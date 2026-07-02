@@ -1,6 +1,6 @@
-# NUVERA — Fintech Website (React + GSAP)
+# NUVERA — Finance Website (React + GSAP)
 
-A premium, animated fintech marketing site inspired by the motion language
+A premium, animated Finance marketing site inspired by the motion language
 and editorial layout of studio sites like trionn.com, reinterpreted with a
 finance-native design system (dark UI, lumen-green accent, transaction
 "PulseGrid" canvas signature animation, animated counters, magnetic CTA,
